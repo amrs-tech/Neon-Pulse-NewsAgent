@@ -1,0 +1,55 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+.turbo/
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+.env
+.env.*
+!.env.example
+
+backend/local_data/
+backend/test-results/
+frontend/test-results/
+frontend/playwright-report/
+
+# Additional sensible defaults to avoid committing secrets, IDE folders, venvs, and local browser data
+# Local data and browser profiles (contains cookies, passwords, keys, etc.)
+local_data/
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Private keys and certs
+*.pem
+*.key
+*.p12
+id_rsa
+id_rsa.pub
+id_ed25519
+
+# SQLite / local DB files and LevelDB/Chrome data
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+*.db
+
+# Python venvs anywhere
+**/.venv/
+**/venv/
+
